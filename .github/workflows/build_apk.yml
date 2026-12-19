@@ -52,7 +52,7 @@ jobs:
           path: |
             .buildozer
             ~/.buildozer
-          key: ${{ runner.os }}-raghav-ultra-v2-${{ hashFiles('buildozer.spec') }}
+          key: ${{ runner.os }}-raghav-ultra-v3-${{ hashFiles('buildozer.spec') }}
 
       - name: Build Debug APK
         run: |
